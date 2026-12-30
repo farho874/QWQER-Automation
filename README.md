@@ -176,3 +176,6 @@ Notes:
    For the app, add a screen class in `pages/mobile/` that extends `BaseScreen`.
 2. Write the test in `tests/test_*.py` using those objects. Keep locators out of tests.
 3. A test that needs both web and the app just asks for both fixtures: `def test_x(page, mobile_driver):`
+
+## Collaborators
+Hi, I'm a new collaborator in this repository
